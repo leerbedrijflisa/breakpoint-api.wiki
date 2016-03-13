@@ -1,0 +1,29 @@
+```
+GET /reports/
+```
+
+Response
+--------
+
+### Data fields
+
+Field      | Description
+-----------|------------
+`id`       | A unique identifier for the bug report.
+`reported` | The date and time (in UTC) the bug report was submitted.
+`title`    | A title that succinctly describes the bug that was reported.
+`project`  | The name of the project that the bug report is part of.
+
+### Example
+```HTTP
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+[{
+  "title": "The app crashes when you don't do anything.",
+  "project": "Idle App"
+}, {
+  "title": "The app doesn't do anything when it crashes.",
+  "project": "Crash App"
+}]
+```

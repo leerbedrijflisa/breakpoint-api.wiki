@@ -22,7 +22,7 @@ Content-Type: application/json
 {
   "id": "a697b3c9-14d2-4f4d-ad45-2c5af8f133e4",
   "title": "The app crashes when you don't do anything.",
-  "project": "Idle App"
+  "project": "Idle App",
   "reported": "2016-03-14T13:09:24.3749378Z"
 }
 ```

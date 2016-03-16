@@ -7,10 +7,10 @@ Request
 
 ### Data fields
 
-Field      | Description
------------|--------------
-`title`    | A title that succinctly describes the bug that was reported.
-`project`  | The name of the project that the bug report is part of.
+Field      | Description | Required
+-----------|-------------|----------
+`title`    | A title that succinctly describes the bug that was reported. | Required
+`project`  | The name of the project that the bug report is part of. | Required
 
 ### Example
 ```HTTP

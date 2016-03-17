@@ -2,8 +2,8 @@
 
 * Reports
   * [`GET` all](List reports)
-  * [`GET` single](Fetch report)
   * [`GET` sorted all](List sorted report)
+  * [`GET` single](Fetch report)
   * [`POST`](Create report)
   * [`PATCH`](Edit report)
   * [`DELETE`](Delete report)

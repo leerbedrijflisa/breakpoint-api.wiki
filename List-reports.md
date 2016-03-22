@@ -2,6 +2,16 @@
 GET /reports/
 ```
 
+Request
+-------
+
+### Query parameters
+
+Field | Description
+------|------------
+sort  | ...
+order | ...
+
 Response
 --------
 

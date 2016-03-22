@@ -9,8 +9,8 @@ Request
 
 Field | Description
 ------|------------
-sort  | ...
-order | ...
+sort  | The name of the data field you want to sort by.
+order | the order you want the items to diplay in, either asc or desc.
 
 Response
 --------

@@ -7,10 +7,13 @@ Request
 
 ### Query parameters
 
-Field | Description
-------|------------
-sort  | The name of the data field you want to sort by.
-order | the order you want the items to diplay in, either asc or desc.
+Field   | Description
+--------|------------
+sort    | The name of the data field you want to sort by.
+order   | The order you want the items to display in, either asc or desc.
+project | The name of the project you want to filter by.
+status  | The current status of the projects to filter by, either open, fixed, closed, won't fix, won't fix (approved)
+
 
 Response
 --------
@@ -23,6 +26,7 @@ Field      | Description
 `title`    | A title that succinctly describes the bug that was reported.
 `project`  | The name of the project that the bug report is part of.
 `reported` | The date and time (in UTC) the bug report was submitted.
+`status`   | The status of the project.
 
 ### Example
 ```HTTP

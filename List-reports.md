@@ -26,7 +26,7 @@ Field      | Description
 `title`    | A title that succinctly describes the bug that was reported.
 `project`  | The name of the project that the bug report is part of.
 `reported` | The date and time (in UTC) the bug report was submitted.
-`status`   | The status of the project.
+`status`   | The status of the report that the bug report is currently in.
 
 ### Example
 ```HTTP

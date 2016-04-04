@@ -1,0 +1,43 @@
+```
+PATCH /reports/guid
+```
+
+Request
+-------
+
+### Data fields
+
+Field      | Description 
+-----------|-------------
+`action`   | Replace for changing the field with the new value
+`field`    | The property to patch
+`value`    | The value to set or add to the property
+
+### Example
+```HTTP
+Content-Type: application/json
+
+[{
+    "action": "replace",
+    "field": "status",
+    "value": "closed"
+}]
+```
+
+Response
+-------
+
+### Example
+```HTTP
+HTTP/1.1 201 Created
+Content-Type: application/json
+
+{
+  "id": "a71a2683-4fd3-499a-b9de-09771f53af5f",
+  "title": "The app crashes when you don't do anything.",
+  "project": "Idle App",
+  "assignee": "User",
+  "status": "closed",
+  "reported": "2016-03-22T09:25:36.7036303Z"
+}
+```

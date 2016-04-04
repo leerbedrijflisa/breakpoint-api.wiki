@@ -20,7 +20,7 @@ Content-Type: application/json
 {
   "title": "The app crashes when you don't do anything.",
   "project": "Idle App",
-  "assignee": "Theo"
+  "assignee": "User"
 }
 ```
 

@@ -6,3 +6,6 @@
   * [`POST`](Create report)
   * [`PATCH`](Edit report)
   * [`DELETE`](Delete report)
+
+* Users
+  * [`GET` all](List users)

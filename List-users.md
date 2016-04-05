@@ -5,6 +5,11 @@ GET /users/
 Request
 -------
 
+### Query parameters
+
+Field   | Description
+--------|------------
+project | The name of the project you want to filter by.
 
 Response
 --------

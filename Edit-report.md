@@ -15,8 +15,10 @@ Field      | Description
 
 ### Patchable fields
 
-`assignee`
-`status` 
+Fields      |
+-----------|
+`assignee` |
+`status`   |
 
 ### Example
 ```HTTP

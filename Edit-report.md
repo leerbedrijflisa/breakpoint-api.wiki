@@ -15,8 +15,6 @@ Field      | Description
 
 ### Patchable fields
 
-`title`
-`project`
 `assignee`
 `status` 
 

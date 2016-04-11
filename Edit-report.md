@@ -13,6 +13,14 @@ Field      | Description
 `field`    | The property to patch
 `value`    | The value to set or add to the property
 
+### Patchable fields
+
+Field       
+--------
+`action`   
+`field`   
+`value`    
+
 ### Example
 ```HTTP
 Content-Type: application/json

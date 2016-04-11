@@ -15,8 +15,6 @@ Field      | Description
 
 ### Patchable fields
 
-Field       
---------
 `action`   
 `field`   
 `value`    

@@ -15,9 +15,10 @@ Field      | Description
 
 ### Patchable fields
 
-`action`   
-`field`   
-`value`    
+`title`
+`project`
+`assignee`
+`status` 
 
 ### Example
 ```HTTP

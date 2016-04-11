@@ -9,11 +9,16 @@ Request
 
 Field   | Description
 --------|------------
-sort    | The name of the data field you want to sort by.
-order   | The order you want the items to display in, either asc or desc.
+sort    | The name of the data field you want to sort by. Paired with order.
+order   | The order you want the items to display in, either asc or desc. Paired with sort.
 project | The name of the project you want to filter by.
 status  | The status of projects you want to filter by.
 assignee| The name of the user whose assigned projects you want to filter by.
+
+### Example
+```
+GET /reports/?sort=project&order=asc
+```
 
 Response
 --------

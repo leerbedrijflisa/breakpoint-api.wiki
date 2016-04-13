@@ -7,11 +7,11 @@ Request
 
 ### Data fields
 
-Field      | Description | Required
------------|-------------|----------
-`title`    | A title that succinctly describes the bug that was reported. | Required
-`project`  | The name of the project that the bug report is part of. | Required
-`assignee` | The name of person the bug report is assigned to. | Optional
+Field      | Description | Required | DataType
+-----------|-------------|----------|---------
+`title`    | A title that succinctly describes the bug that was reported. | Required | String
+`project`  | The name of the project that the bug report is part of. | Required | String
+`assignee` | The name of person the bug report is assigned to. | Optional | String
 
 ### Example
 ```HTTP
@@ -29,11 +29,11 @@ Response
 
 ### Data fields
 
-Field      | Description
------------|------------
-`id`       | A unique identifier for the bug report.
-`status`   | The status of the report that the bug report is currently in.
-`reported` | The date and time (in UTC) the bug report was submitted.
+Field      | Description | DataType
+-----------|-------------|----------
+`id`       | A unique identifier for the bug report. | Guid
+`status`   | The status of the report that the bug report is currently in. | String
+`reported` | The date and time (in UTC) the bug report was submitted. | DateTime
 
 ### Example
 ```HTTP

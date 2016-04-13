@@ -15,10 +15,10 @@ Field      | Description
 
 ### Patchable fields
 
-Fields      |
------------|
-`assignee` |
-`status`   |
+Fields     | Description | DataType
+-----------|-------------|----------
+`assignee` | The name of person the bug report is assigned to. | String
+`status`   | The status of the report that the bug report is currently in. | String
 
 ### Example
 ```HTTP

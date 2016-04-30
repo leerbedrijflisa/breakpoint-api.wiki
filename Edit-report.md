@@ -19,6 +19,7 @@ Fields     | Description | DataType | Allowed Values
 -----------|-------------|----------|---------------
 `assignee` | The name of person the bug report is assigned to. | String | text
 `status`   | The status of the report that the bug report is currently in. | String | open, fixed, closed, won't fix and won't fix (approved)
+`comment` | The comment that is attached to a bug report | String | text
 
 ### Example
 ```HTTP

@@ -3,7 +3,7 @@
 * Reports
   * [`GET` all](List reports)
   * [`GET` single](Fetch report)
-  * [`POST`](Create report)
+  * [`POST` report](Create report)
   * [`POST` comment](Create comment)
   * [`POST` member](Create membership)
   * [`PATCH`](Edit report)

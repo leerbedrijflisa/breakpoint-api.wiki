@@ -4,6 +4,7 @@
   * [`GET` all](List reports)
   * [`GET` single](Fetch report)
   * [`POST`](Create report)
+  * [`POST-member`](Create membership)
   * [`PATCH`](Edit report)
   * [`DELETE`](Delete report)
 

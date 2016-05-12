@@ -1,8 +1,8 @@
 **API reference**
 
 * Reports
-  * [`GET` all](List reports)
-  * [`GET` single](Fetch report)
+  * [`GET` all reports](List reports)
+  * [`GET` single report](Fetch report)
   * [`POST` report](Create report)
   * [`POST` comment](Create comment)
   * [`POST` member](Create membership)

@@ -3,11 +3,15 @@
 * Reports
   * [`GET` all reports](List reports)
   * [`GET` single report](Fetch report)
-  * [`GET` memberships](Fetch memberships)
   * [`POST` report](Create report)
-  * [`POST` comment](Create comment)
-  * [`POST` membership](Create membership)
   * [`PATCH`](Edit report)
+
+* Comments
+  * [`POST` comment](Create comment)
+
+* MemberShips
+  * [`GET` memberships](Fetch memberships)
+  * [`POST` membership](Create membership)
   * [`DELETE` membership](Delete membership)
 
 * Users

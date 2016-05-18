@@ -6,9 +6,9 @@
   * [`GET` memberships](Fetch memberships)
   * [`POST` report](Create report)
   * [`POST` comment](Create comment)
-  * [`POST` member](Create membership)
+  * [`POST` membership](Create membership)
   * [`PATCH`](Edit report)
-  * [`DELETE`](Delete report)
+  * [`DELETE` membership](Delete membership)
 
 * Users
   * [`GET` all](List users)

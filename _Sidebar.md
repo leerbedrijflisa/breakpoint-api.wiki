@@ -8,6 +8,7 @@
 
 * Comments
   * [`POST` comment](Create comment)
+  * [`PATCH`](Edit comment)
 
 * MemberShips
   * [`GET` memberships](Fetch memberships)

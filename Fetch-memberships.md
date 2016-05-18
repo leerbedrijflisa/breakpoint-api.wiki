@@ -22,13 +22,13 @@ Content-Type: application/json
   {
     "id": "458312d4-310d-4e79-98f1-4ebe008d2ef7",
     "userName": "User",
-    "project": "Breakpoint_Api",
+    "project": "projectname",
     "role": "tester"
   },
   {
     "id": "ce31b00d-0110-44b1-9458-fa438c6995d9",
     "userName": "User2",
-    "project": "Breakpoint_Api",
+    "project": "projectname",
     "role": "Developer"
   }
 ]

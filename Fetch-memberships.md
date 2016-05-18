@@ -1,6 +1,5 @@
 ```
-GET /memberships/Breakpoint_Api
-```
+GET /memberships/projectname
 
 Response
 --------

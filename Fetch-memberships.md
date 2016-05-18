@@ -1,5 +1,6 @@
 ```
 GET /memberships/projectname
+```
 
 Response
 --------

@@ -4,11 +4,11 @@
   * [`GET` all reports](List reports)
   * [`GET` single report](Fetch report)
   * [`POST` report](Create report)
-  * [`PATCH`](Edit report)
+  * [`PATCH` report](Edit report)
 
 * Comments
   * [`POST` comment](Create comment)
-  * [`PATCH`](Edit report)
+  * [`PATCH` comment](Edit report)
 
 * MemberShips
   * [`GET` memberships](Fetch memberships)

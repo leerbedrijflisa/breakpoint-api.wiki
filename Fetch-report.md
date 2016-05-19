@@ -29,7 +29,7 @@ Content-Type: application/json
   "assignee": " ",
   "status": "open",
   "reported": "2016-04-26T09:12:09.0795933Z",
-  "comment": [
+  "comments": [
     {
       "id": "0ea72462-2a86-4e62-a7c3-8c03ad798966",
       "username": "Name of user",

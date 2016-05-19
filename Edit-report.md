@@ -18,7 +18,7 @@ Field      | Description
 Fields     | Description | DataType | Allowed Values
 -----------|-------------|----------|---------------
 `comment`  | The text in a comment. | Object | text
-`deleted`  | The field that indicates whether the comment is deleted or not. | Boolean | True, False
+`deleted`  | The field that indicates whether the comment is deleted or not. | Boolean | true, false
 
 ### Example
 ```HTTP

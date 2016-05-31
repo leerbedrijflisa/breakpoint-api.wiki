@@ -47,7 +47,7 @@ Content-Type: application/json
 }, {
   "title": "The app doesn't do anything when it crashes.",
   "project": "Crash App",
-  "description": "When the app crashes, the app doesn't do anything..."
+  "description": "When the app crashes, the app doesn't do anything...",
   "assignee": "Marvin"
 }]
 ```

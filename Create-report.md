@@ -21,6 +21,7 @@ Content-Type: application/json
 {
   "title": "The app crashes when you don't do anything.",
   "project": "Idle App",
+  "description": "When i don't do anything, the app just crashes.",
   "assignee": {
     "userName": "User"
   }

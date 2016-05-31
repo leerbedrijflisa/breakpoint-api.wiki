@@ -31,6 +31,7 @@ Field      | Description
 `title`    | A title that succinctly describes the bug that was reported.
 `project`  | The name of the project that the bug report is part of.
 `description`  | A detailed explanation of the problem.
+`solvedCommit`  | The name of the commit the bug report was solved in.
 `assignee` | The name of the person the bug report is assigned to.
 `reported` | The date and time (in UTC) the bug report was submitted.
 

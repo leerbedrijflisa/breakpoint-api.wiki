@@ -11,7 +11,7 @@ Field      | Description | Required | DataType
 -----------|-------------|----------|---------
 `title`    | A title that succinctly describes the bug that was reported. | Required | String
 `project`  | The name of the project that the bug report is part of. | Required | String
-`description`  | A detailed explanation of the problem.  Required | String
+`description`  | A detailed explanation of the problem. | Required | String
 `assignee` | The 'userName' or 'group' the bug report has been assigned to. | Optional | Object
 
 ### Example

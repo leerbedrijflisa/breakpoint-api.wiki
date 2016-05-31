@@ -13,8 +13,6 @@ Field      | Description
 `field`    | The property to patch
 `value`    | The value to set or add to the property
 
-blyb
-
 ### Patchable fields
 
 Fields     | Description | DataType | Allowed Values

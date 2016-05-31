@@ -18,7 +18,7 @@ Field      | Description
 Fields     | Description | DataType | Allowed Values
 -----------|-------------|----------|---------------
 `comment`  | The text in a comment. | Object | text
-`status`   | The field that indicates whether the comment is deleted or not. | String | "open", "archived"
+`status`   | The field that indicates whether the comment is deleted or not. | String | open, archived
 
 ### Example
 ```HTTP

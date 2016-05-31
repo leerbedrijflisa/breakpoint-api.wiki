@@ -18,6 +18,7 @@ Field      | Description
 Fields     | Description | DataType | Allowed Values
 -----------|-------------|----------|---------------
 `assignee` | The 'userName' or 'group' the bug has been assigned to. | Object | text
+`description`  | A detailed explanation of the problem. | String | text
 `status`   | The status of the report that the bug report is currently in. | String | open, fixed, closed, won't fix and won't fix (approved)
 `comment` | The comment that is attached to a bug report | String | text
 
@@ -45,6 +46,7 @@ Content-Type: application/json
 {
   "id": "a71a2683-4fd3-499a-b9de-09771f53af5f",
   "title": "The app crashes when you don't do anything.",
+  "description": "If i don't do anything the app crashes...",
   "project": "Idle App",
   "assignee": {
     "userName": "User"

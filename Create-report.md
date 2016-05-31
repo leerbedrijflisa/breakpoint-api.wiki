@@ -47,6 +47,7 @@ Content-Type: application/json
   "id": "a71a2683-4fd3-499a-b9de-09771f53af5f",
   "title": "The app crashes when you don't do anything.",
   "project": "Idle App",
+  "description": "When i don't do anything, the app just crashes.",
   "assignee": {
     "group": "Name of Group"
   },

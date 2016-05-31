@@ -30,6 +30,7 @@ Field      | Description
 `id`       | A unique identifier for the bug report.
 `title`    | A title that succinctly describes the bug that was reported.
 `project`  | The name of the project that the bug report is part of.
+`description`  | A detailed explanation of the problem.
 `assignee` | The name of the person the bug report is assigned to.
 `reported` | The date and time (in UTC) the bug report was submitted.
 

@@ -42,10 +42,12 @@ Content-Type: application/json
 [{
   "title": "The app crashes when you don't do anything.",
   "project": "Idle App",
+  "description": "When i am doing nothing, the app just crashes...",
   "assignee": "Simon"
 }, {
   "title": "The app doesn't do anything when it crashes.",
   "project": "Crash App",
+  "description": "When the app crashes, the app doesn't do anything..."
   "assignee": "Marvin"
 }]
 ```

@@ -31,8 +31,9 @@ Field      | Description
 `title`    | A title that succinctly describes the bug that was reported.
 `project`  | The name of the project that the bug report is part of.
 `description`  | A detailed explanation of the problem.
-`solvedCommit`  | The name of the commit the bug report was solved in.
 `assignee` | The name of the person the bug report is assigned to.
+`priority` | The importance of the bug report.
+`solvedCommit`  | The name of the commit the bug report was solved in.
 `reported` | The date and time (in UTC) the bug report was submitted.
 
 ### Example
@@ -44,11 +45,13 @@ Content-Type: application/json
   "title": "The app crashes when you don't do anything.",
   "project": "Idle App",
   "description": "When i am doing nothing, the app just crashes...",
-  "assignee": "Simon"
+  "assignee": "Simon",
+  "priority": "fixWhenever"
 }, {
   "title": "The app doesn't do anything when it crashes.",
   "project": "Crash App",
   "description": "When the app crashes, the app doesn't do anything...",
-  "assignee": "Marvin"
+  "assignee": "Marvin",
+  "priority": "fixImmediately"
 }]
 ```

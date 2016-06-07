@@ -19,7 +19,7 @@ Fields     | Description | DataType | Allowed Values
 -----------|-------------|----------|---------------
 `assignee` | The 'userName' or 'group' the bug has been assigned to. | Object | text
 `description`  | A detailed explanation of the problem. | String | text
-`solvedCommit`  | The name of the commit the buf report was solved in. | String | text
+`solvedCommit`  | The name of the commit the bug report was solved in. | String | text
 `status`   | The status of the report that the bug report is currently in. | String | open, fixed, closed, won't fix and won't fix (approved)
 `comment` | The comment that is attached to a bug report | String | text
 

@@ -30,6 +30,8 @@ Response
 Field      | Description | DataType
 -----------|-------------|----------
 `id`       | A unique identifier for a particular comment. | Guid
+`userName` | The user name of the user that poster the comment. | String
+`userName` | The user name of the user that poster the comment. | String
 `created`  | The date and time (in UTC) the comment was submitted. | DateTime
 
 ### Example

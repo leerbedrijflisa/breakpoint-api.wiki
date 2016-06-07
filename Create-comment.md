@@ -30,7 +30,7 @@ Response
 Field      | Description | DataType
 -----------|-------------|----------
 `id`       | A unique identifier for a particular comment. | Guid
-`created` | The date and time (in UTC) the comment was submitted. | DateTime
+`created`  | The date and time (in UTC) the comment was submitted. | DateTime
 
 ### Example
 ```HTTP
@@ -39,7 +39,7 @@ Content-Type: application/json
 
 {
   "id": "0e646069-80ef-4514-a89a-9f9c5350defc",
-  "username": "User",
+  "userName": "User",
   "comment": "Plain text",
   "created": "2016-05-10T08:36:52.8698524Z",
   "status": "open",

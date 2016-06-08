@@ -15,7 +15,7 @@ userName| The name of the user you want to filter by.
 
 ### Example
 ```
-GET /memberships/?project=BreakpointApi&userName=Jason
+GET /memberships/?project=BreakpointApi&userName=User
 ```
 
 Response
